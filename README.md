@@ -1,0 +1,2 @@
+# adv-java-mini-project-hospital-management-system-
+A simple desktop app for managing hospital patients and appointments, built with Java Swing for the interface and JDBC for MySQL database access. Add, view, and delete patients, and book, view, and cancel appointments. Deleting a patient also removes their appointments through a foreign key. Built as a BCA 3rd semester Advanced Java mini project.
